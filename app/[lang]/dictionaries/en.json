@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Sandbox Pricing Calculator",
+    "description": "Estimate monthly Sandbox cost across running, paused, and recycled lifecycle states"
+  },
+  "header": {
+    "title": "Sandbox Pricing Calculator",
+    "subtitle": "CPU and RAM billed per second while running; paused pays only for storage beyond the free tier; recycled is free"
+  },
+  "langSwitch": {
+    "label": "中文",
+    "aria": "切换到中文",
+    "target": "zh"
+  },
+  "specs": {
+    "sectionTitle": "· Specs",
+    "vcpuLabel": "vCPU (cores)",
+    "vcpuHint": "1–8 cores",
+    "ramLabel": "RAM (MiB)",
+    "ramHint": "512–8192, multiples of 512",
+    "countLabel": "Instances",
+    "countHint": "Each instance includes {disk} GB ephemeral storage, free while running"
+  },
+  "lifecycle": {
+    "sectionTitle": "· Lifecycle allocation ({hours} h / month)",
+    "run": "Running",
+    "pause": "Paused",
+    "recycle": "Recycled",
+    "recycleNote": "Recycled (remaining hours; instance destroyed, free)",
+    "hours": "{n} h",
+    "runAria": "Running hours",
+    "pauseAria": "Paused hours"
+  },
+  "result": {
+    "cpuRow": "CPU · running {hours} h",
+    "ramRow": "RAM · running {hours} h",
+    "storageRow": "Persistent storage · paused {hours} h",
+    "storageOver": "{gb} GB over free tier",
+    "storageFree": "within free tier",
+    "recycleRow": "Recycled · {hours} h · free",
+    "totalLabel": "Monthly total",
+    "perInstance": "{price} per instance / mo",
+    "perRunHour": "≈ {price} per running hour"
+  },
+  "footer": {
+    "rates": "Rates: CPU $0.0000098/core·s · RAM $0.0000032/GiB·s · persistent storage $0.00009/GB·h (60 GB free per account)",
+    "notes": "Each running instance includes 20 GB of free ephemeral storage; templates are free. CPU and RAM stop billing when paused; recycled instances are destroyed and incur no charges. Estimates for reference only."
+  }
+}

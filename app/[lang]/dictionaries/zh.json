@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Sandbox 价格计算器",
+    "description": "按运行、暂停、回收三种生命周期状态估算 Sandbox 每月费用"
+  },
+  "header": {
+    "title": "Sandbox 价格计算器",
+    "subtitle": "运行按秒计费 CPU 与内存，暂停仅计超额持久存储，回收后不计费"
+  },
+  "langSwitch": {
+    "label": "EN",
+    "aria": "Switch to English",
+    "target": "en"
+  },
+  "specs": {
+    "sectionTitle": "· 规格",
+    "vcpuLabel": "vCPU（核）",
+    "vcpuHint": "1–8 核",
+    "ramLabel": "内存（MiB）",
+    "ramHint": "512–8192，512 的倍数",
+    "countLabel": "实例数",
+    "countHint": "每实例固定 {disk} GB 临时存储，运行时免费"
+  },
+  "lifecycle": {
+    "sectionTitle": "· 生命周期分配（每月 {hours} 小时）",
+    "run": "运行",
+    "pause": "暂停",
+    "recycle": "回收",
+    "recycleNote": "回收（剩余时长自动计入，实例已销毁，不计费）",
+    "hours": "{n} 小时",
+    "runAria": "运行小时数",
+    "pauseAria": "暂停小时数"
+  },
+  "result": {
+    "cpuRow": "CPU · 运行 {hours} 小时",
+    "ramRow": "内存 · 运行 {hours} 小时",
+    "storageRow": "持久存储 · 暂停 {hours} 小时",
+    "storageOver": "超额 {gb} GB",
+    "storageFree": "免费额度内",
+    "recycleRow": "回收 · {hours} 小时 · 不计费",
+    "totalLabel": "每月总计",
+    "perInstance": "单实例 {price} / 月",
+    "perRunHour": "折合运行时 {price} / 小时"
+  },
+  "footer": {
+    "rates": "费率：CPU $0.0000098/核·秒 · 内存 $0.0000032/GiB·秒 · 持久存储 $0.00009/GB·时（每账户 60 GB 免费）",
+    "notes": "运行时每实例含 20 GB 临时存储，免费；模板免费。暂停后 CPU 与内存停止计费；回收后实例销毁，完全不计费。金额仅供参考。"
+  }
+}
